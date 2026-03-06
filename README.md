@@ -1,4 +1,4 @@
-# VulnScope AI (AWS-focused MVP)
+# appsec-lens-aws (AWS-focused MVP)
 
 Internal AppSec intelligence MVP that aggregates findings from multiple tools, stores raw + normalized records, and supports natural-language security queries.
 
@@ -20,7 +20,6 @@ models/               # SQLAlchemy normalized finding model
 services/             # normalization, query parsing, ask + ingest services
 workers/              # scheduler-oriented ingestion entrypoint
 infra/aws/            # AWS deployment notes
-infra/azure/          # Azure deployment notes
 docs/                 # architecture and normalization strategy
 tests/                # sample pytest tests
 scripts/              # local run helpers

@@ -2,13 +2,13 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    app_name: str = "VulnScope AI"
+    app_name: str = "appsec-lens-aws"
     env: str = "dev"
     log_level: str = "INFO"
 
-    postgres_dsn: str = "postgresql+psycopg2://vulnscope:vulnscope@postgres:5432/vulnscope"
+    postgres_dsn: str = "postgresql+psycopg2://appsec_lens_aws:appsec_lens_aws@postgres:5432/appsec_lens_aws"
     mongodb_uri: str = "mongodb://mongodb:27017"
-    mongodb_db: str = "vulnscope_raw"
+    mongodb_db: str = "appsec_lens_aws_raw"
 
     sonatype_iq_base_url: str = "https://iq.example.com"
     sonatype_iq_token: str = ""

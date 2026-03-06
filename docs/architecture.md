@@ -1,4 +1,4 @@
-# VulnScope AI MVP architecture
+# appsec-lens-aws MVP architecture
 
 ## Data flow
 1. Connector authenticates to tool API.

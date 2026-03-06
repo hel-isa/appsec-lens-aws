@@ -12,7 +12,7 @@ from services.ingestion_service import ingest_tool
 
 Base.metadata.create_all(bind=engine)
 
-app = FastAPI(title="VulnScope AI", version="0.1.0")
+app = FastAPI(title="appsec-lens-aws", version="0.1.0")
 templates = Jinja2Templates(directory="app/templates")
 
 

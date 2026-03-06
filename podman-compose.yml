@@ -6,18 +6,18 @@ services:
     ports:
       - "8000:8000"
     environment:
-      POSTGRES_DSN: postgresql+psycopg2://vulnscope:vulnscope@postgres:5432/vulnscope
+      POSTGRES_DSN: postgresql+psycopg2://appsec_lens_aws:appsec_lens_aws@postgres:5432/appsec_lens_aws
       MONGODB_URI: mongodb://mongodb:27017
-      MONGODB_DB: vulnscope_raw
+      MONGODB_DB: appsec_lens_aws_raw
     depends_on:
       - postgres
       - mongodb
   postgres:
     image: postgres:16
     environment:
-      POSTGRES_DB: vulnscope
-      POSTGRES_USER: vulnscope
-      POSTGRES_PASSWORD: vulnscope
+      POSTGRES_DB: appsec_lens_aws
+      POSTGRES_USER: appsec_lens_aws
+      POSTGRES_PASSWORD: appsec_lens_aws
     ports:
       - "5432:5432"
     volumes:
