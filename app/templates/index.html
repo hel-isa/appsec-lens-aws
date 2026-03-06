@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>appsec-lens-aws</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 2rem; }
+      textarea { width: 100%; max-width: 760px; }
+      pre { background: #f5f5f5; padding: 1rem; border-radius: 8px; }
+    </style>
+  </head>
+  <body>
+    <h1>appsec-lens-aws MVP</h1>
+    <p>Ask a natural language AppSec question grounded on normalized findings.</p>
+    <textarea id="question" rows="3" placeholder="Do we currently have CVE-2025-12345?"></textarea><br/>
+    <button onclick="ask()">Ask</button>
+    <pre id="result">{}</pre>
+
+    <script>
+      async function ask() {
+        const question = document.getElementById('question').value;
+        const response = await fetch('/ask', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({question})
+        });
+        const data = await response.json();
+        document.getElementById('result').textContent = JSON.stringify(data, null, 2);
+      }
+    </script>
+  </body>
+</html>
