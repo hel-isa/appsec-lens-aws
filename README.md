@@ -1,6 +1,6 @@
 # appsec-lens-aws (AWS-focused MVP)
 
-Internal AppSec intelligence MVP that aggregates findings from multiple tools, stores raw + normalized records, and supports natural-language security queries.
+Internal AppSec intelligence MVP that aggregates findings from multiple tools, stores raw + normalized records, and supports structured/keyword-driven security queries over a normalized model.
 
 ## Tech stack
 - **API**: FastAPI
